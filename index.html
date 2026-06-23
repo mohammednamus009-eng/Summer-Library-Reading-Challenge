@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Summer Library Reading Challenge</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background-color: aliceblue; color: darkblue; margin: 0; padding: 15px; box-sizing: border-box; }
+        header { background-color: royalblue; color: white; text-align: center; padding: 20px; border: 2px solid darkblue; box-shadow: 2px 2px 6px gray; margin-bottom: 15px; }
+        header h1 { margin: 0 0 5px 0; text-transform: uppercase; letter-spacing: 1px; }
+        header p { margin: 0; font-size: 14px; color: lightcyan; }
+        h2 { text-align: center; font-size: 22px; margin: 0 0 10px 0; text-transform: uppercase; letter-spacing: 1px; color: crimson; }
+        p.instructions { text-align: center; font-size: 13px; font-weight: bold; margin: 0 auto 15px auto; color: darkcyan; background-color: lightyellow; padding: 6px 15px; border: 2px dashed orange; border-radius: 6px; display: block; width: max-content; }
+        .container { display: flex; justify-content: space-between; align-items: flex-start; max-width: 100%; gap: 15px; }
+        .main-content-wrapper { width: 74%; display: flex; flex-direction: column; gap: 15px; }
+        .side-form-wrapper { width: 24%; background-color: white; border: 2px solid royalblue; padding: 15px; box-shadow: 2px 2px 6px gray; }
+        .hero-section { background-color: white; border: 2px solid royalblue; padding: 20px; text-align: center; box-shadow: 2px 2px 6px gray; }
+        .hero-image { width: 100%; max-width: 350px; height: auto; margin-top: 15px; border: 2px solid royalblue; }
+        .card-container { display: flex; justify-content: space-between; gap: 12px; }
+        .card { background-color: white; border: 2px solid royalblue; padding: 12px; width: 32%; text-align: center; box-shadow: 2px 2px 6px gray; transition: transform 0.2s ease, background-color 0.2s ease; }
+        .card:hover { transform: translateY(-4px); background-color: lightcyan; }
+        .card h3 { margin: 0 0 8px 0; color: crimson; text-transform: uppercase; font-size: 14px; border-bottom: 1px solid royalblue; padding-bottom: 4px; }
+        .card p { margin: 5px 0; font-size: 12px; }
+        .card strong { color: crimson; }
+        .form-title { font-size: 16px; color: royalblue; text-transform: uppercase; font-weight: bold; margin: 0 0 12px 0; text-align: center; border-bottom: 2px solid royalblue; padding-bottom: 4px; }
+        .form-group { display: flex; flex-direction: column; margin-bottom: 12px; }
+        .form-group label { font-size: 12px; font-weight: bold; color: darkblue; margin-bottom: 4px; }
+        .form-group input { padding: 6px; border: 1px solid royalblue; font-size: 12px; background-color: lightyellow; }
+        .submit-btn { width: 100%; background-color: crimson; color: white; padding: 8px; border: none; font-weight: bold; text-transform: uppercase; cursor: pointer; border-radius: 4px; box-shadow: 1px 1px 4px gray; transition: background-color 0.2s ease; }
+        .submit-btn:hover { background-color: darkblue; }
+        footer { text-align: right; margin-top: 25px; padding-top: 10px; border-top: 2px dashed royalblue; }
+        .credits { font-size: 13px; font-weight: bold; color: darkcyan; background-color: lightyellow; padding: 5px 15px; border: 1px solid orange; display: inline-block; text-transform: uppercase; letter-spacing: 0.5px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Summer Library Reading Challenge</h1>
+        <p>Read Books, Track Your Progress, and Win Awesome Rewards</p>
+    </header>
+
+    <p class="instructions">🚀 Welcome Program: Track your reading achievements below!</p>
+
+    <div class="container">
+
+        <div class="main-content-wrapper">
+            
+            <div class="hero-section">
+                <h2>Welcome to the 2026 Reading Program</h2>
+                <p>This summer, challenge yourself to dive into new worlds. Pick up a book at our library, track the pages you read, and unlock great prize tiers!</p>
+                <img src="photo.png" alt="Library Challenge Image" class="hero-image">
+            </div>
+
+            <div class="card-container">
+                <div class="card">
+                    <h3>Bronze Tier</h3>
+                    <p><strong>Goal:</strong> 3 Books</p>
+                    <p>Reward: Free library sticker and bookmark package.</p>
+                </div>
+                <div class="card">
+                    <h3>Silver Tier</h3>
+                    <p><strong>Goal:</strong> 7 Books</p>
+                    <p>Reward: Custom library keychain and free snack voucher.</p>
+                </div>
+                <div class="card">
+                    <h3>Gold Tier</h3>
+                    <p><strong>Goal:</strong> 12+ Books</p>
+                    <p>Reward: Golden medal certificate and grand raffle ticket.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="side-form-wrapper">
+            <div class="form-title">Sign Up Now</div>
+            <form action="#" method="POST">
+                <div class="form-group">
+                    <label for="student-name">Full Name:</label>
+                    <input type="text" id="student-name" name="student-name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="grade-level">Grade Level:</label>
+                    <input type="text" id="grade-level" name="grade-level" placeholder="e.g. Grade 11" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="card-num">Library Card #:</label>
+                    <input type="text" id="card-num" name="card-num" placeholder="Card number" required>
+                </div>
+
+                <button type="submit" class="submit-btn">Register</button>
+            </form>
+        </div>
+
+    </div>
+
+    <footer>
+        <div class="credits">This web works by Mohammed Namus (Web Design 2026)</div>
+    </footer>
+
+</body>
+</html>
